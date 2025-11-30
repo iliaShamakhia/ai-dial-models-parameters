@@ -10,5 +10,6 @@ run(
     print_only_content=True,
     # TODO:
     #  Use `temperature` parameter with value in range from 0.0 to 1.0!
-    #  (Optional) Use `temperature` parameter with value 2.1 and check what happens
+    #  (Optional) Use `temperature` parameter with value 2.1 and check what happens. Returns bad request status code
+    temperature=0.6
 )
